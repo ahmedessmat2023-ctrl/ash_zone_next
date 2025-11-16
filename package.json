@@ -1,0 +1,60 @@
+{
+  "name": "ash-zone-next",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "htflow:dev": "htflow serve dev",
+    "htflow:build": "htflow build",
+    "htflow:audit": "htflow audit",
+    "htflow:init": "htflow init"
+  },
+  "dependencies": {
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "motion": "^12.23.24",
+    "motion-v": "^1.7.4",
+    "next": "^14.2.33",
+    "next.js": "^1.0.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "19.2.4",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3"
+  },
+  "htflow": {
+    "version": "1.9.4",
+    "rules": {
+      "html": {
+        "semanticElements": true,
+        "accessibility": true,
+        "webflowCompatible": true
+      },
+      "css": {
+        "vanillaOnly": true,
+        "noFrameworks": true,
+        "responsiveBreakpoints": [
+          991,
+          767,
+          479
+        ]
+      },
+      "javascript": {
+        "vanillaOnly": true,
+        "noFrameworks": true,
+        "modernES6": true
+      }
+    },
+    "project": {
+      "type": "htflow",
+      "webflowCompatible": true
+    }
+  }
+}

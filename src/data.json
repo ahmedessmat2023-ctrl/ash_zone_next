@@ -1,0 +1,210 @@
+{
+  "hero": {
+    "eyebrow": "ASH ZONE STUDIO / EVENT OPS + MEDIA",
+    "title": "Marketing events & activations",
+    "subtitle": "We choreograph brand moments end-to-end.",
+    "description": "From arena launches to nimble retail takeovers, we fuse experiential builds, branding materials, and paid media so every activation lands measurable impact.",
+    "ctaPrimary": "Plan an event",
+    "ctaSecondary": "See activations",
+    "stats": [
+      { "label": "events produced", "value": "180+" },
+      { "label": "cities lit", "value": "24" },
+      { "label": "media impressions", "value": "1.9B" },
+      { "label": "avg. roi", "value": "7.1x" }
+    ]
+  },
+  "work": [
+    {
+      "img": "/media/68e2857f3bb9f25ca3ea81ab_4cee3d6c-44f7-41be-846b-8192a92bc7e6.avif",
+      "title": "Orbit Expo Tour",
+      "subtitle": "Flagship marketing event",
+      "description": "Eleven-city product education tour with broadcast-ready keynote set, guest CRM flows, and in-venue media capture pods.",
+      "badge": "Event Ops",
+      "results": "92% of guests opted into nurture",
+      "location": "Cairo, Egypt"
+    },
+    {
+      "img": "/media/68e2857f58b60449ec3681e8_9541b5e9-8fe0-4ee7-9580-894ba0860e2e.avif",
+      "title": "Pulse Activation Grid",
+      "subtitle": "Street + retail takeover",
+      "description": "Modular kiosks, programmable lighting, and localized sampling menus redeployed nightly across high streets.",
+      "badge": "Activation",
+      "results": "41% lift in unaided awareness",
+      "location": "Giza, Egypt"
+    },
+    {
+      "img": "/media/68e2857f5da29047d6be01a6_40cc7d44-8d6e-4684-aa14-ebfce4630448.avif",
+      "title": "Midnight Market",
+      "subtitle": "Branded night market",
+      "description": "Immersive bazaar format with creator booths, live screen-print studio, and branded merch drops every hour.",
+      "badge": "Branding",
+      "results": "3.4x merch sell-through",
+      "location": "New Cairo, Egypt"
+    },
+    {
+      "img": "/media/68e2857f9767e85c2878195e_e0f0f613-5ff1-4f59-9ac3-187ed930f61a.avif",
+      "title": "Signal Surge Broadcast",
+      "subtitle": "Media + content hub",
+      "description": "Centralized control room that synchronized paid social, DOOH, and creator content for a 48-hour launch window.",
+      "badge": "Media",
+      "results": "CPA down 28%",
+      "location": "Cairo, Egypt"
+    },
+    {
+      "img": "/media/68e2857f3bb9f25ca3ea81ab_4cee3d6c-44f7-41be-846b-8192a92bc7e6.avif",
+      "title": "Nile Valley Summit",
+      "subtitle": "Enterprise conference",
+      "description": "Three-day tech summit with keynote stages, networking lounges, and live product demonstrations across multiple venues.",
+      "badge": "Event Ops",
+      "results": "2,400+ attendees",
+      "location": "New Cairo, Egypt"
+    },
+    {
+      "img": "/media/68e2857f58b60449ec3681e8_9541b5e9-8fe0-4ee7-9580-894ba0860e2e.avif",
+      "title": "Downtown Retail Blitz",
+      "subtitle": "Pop-up experience",
+      "description": "Rapid-deployment retail takeovers in high-traffic zones with interactive product stations and live sampling.",
+      "badge": "Activation",
+      "results": "15K+ foot traffic",
+      "location": "Cairo Downtown, Egypt"
+    }
+  ],
+  "services": [
+    {
+      "title": "Marketing Event Command",
+      "tagline": "Flagship launches",
+      "description": "Concept, programming, and run-of-show for conferences, summit keynotes, and arena reveals built for earned coverage.",
+      "capabilities": [
+        "Experience strategy",
+        "Run-of-show + talent",
+        "Guest ops + CRM",
+        "Vendor management"
+      ],
+      "image": "/media/68e2857fa88fc4a6fc59c8d2_9e586d37-8079-4643-9ad7-472fa3af1f53.avif"
+    },
+    {
+      "title": "Activation Strike Teams",
+      "tagline": "Street + retail",
+      "description": "Travel-ready crews design and deploy sampling pods, product demos, and neighborhood drops that feel bespoke per city.",
+      "capabilities": [
+        "Pop-up architecture",
+        "Field staffing",
+        "Sampling + promo kits",
+        "Compliance + permitting"
+      ],
+      "image": "/media/68e2857fb502aab360a3f7e0_4e6c943a-9beb-4237-a248-1ae1d983750b.avif"
+    },
+    {
+      "title": "Branding Materials Lab",
+      "tagline": "On-demand assets",
+      "description": "Identity systems, motion loops, fabrication-ready artwork, and print toolkits so every touchpoint feels intentional.",
+      "capabilities": [
+        "Event identities",
+        "Fabrication specs",
+        "Motion + LED loops",
+        "Print + OOH kits"
+      ],
+      "image": "/media/68e2857fbb0a9c959c7bf431_9b9259c1-a778-4e53-8d06-f46acedc5763.avif"
+    },
+    {
+      "title": "Media Buying War Room",
+      "tagline": "Paid + earned",
+      "description": "Performance strategists align channel mix, negotiate placements, and sync paid media with live activations.",
+      "capabilities": [
+        "Channel mix modeling",
+        "Digital + OOH buys",
+        "Creator amplification",
+        "Measurement ops"
+      ],
+      "image": "/media/68e285811e2c71754c21e88b_6dd9d6cc-3399-4d16-91a9-4b36b4d2e5ce.avif"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Jumia",
+      "logo": "/media/jumia-logo.png",
+      "testimonial": "Ash Zone ran our flagship commerce festival like a touring show—from branded stages to performance media, nothing slipped.",
+      "person": "Ahmed Essmat",
+      "role": "Head of offline marketing, Jumia"
+    },
+    {
+      "name": "Orange Circle",
+      "logo": "/media/orangecircle-logo.png",
+      "testimonial": "They rebuilt our roadshow kit with modular branding, shoppable QR flows, and a synced paid media spine.",
+      "person": "Diana Morad",
+      "role": "Managing Partner, Orange Circle"
+    },
+    {
+      "name": "Samsung",
+      "logo": "/media/samsung-logo.png",
+      "testimonial": "Event ops, fabrication drawings, and media buying lived in one Slack channel—we saw performance results inside 24 hours.",
+      "person": "Kevin Park",
+      "role": "Head of IM Marketing, Samsung SSA"
+    }
+  ],
+  "process": [
+    {
+      "phase": "01",
+      "title": "Blueprint",
+      "description": "Insights, site visits, and sponsor objectives roll into one activation strategy and media blueprint.",
+      "deliverables": [
+        "Experience playbook",
+        "Budget + channel map",
+        "Risk + compliance grid"
+      ]
+    },
+    {
+      "phase": "02",
+      "title": "Fabricate",
+      "description": "Design, branding materials, fabrication drawings, and staffing plans are built in parallel with media buys.",
+      "deliverables": [
+        "3D layouts + signage",
+        "Run-of-show",
+        "Media flighting"
+      ]
+    },
+    {
+      "phase": "03",
+      "title": "Amplify",
+      "description": "Event control room syncs field crews with media and reporting. We optimize spend hourly until teardown.",
+      "deliverables": [
+        "Live ops dashboards",
+        "Paid + earned sync",
+        "Post-show debrief"
+      ]
+    }
+  ],
+  "gallery": [
+    { "src": "/media/20250216_142103.jpg", "label": "Ops war room", "location": "New Cairo HQ" },
+    { "src": "/media/AP1GczPWMgGeAW2OwTABvqMbE3pSbaFD.webp", "label": "Projection runway", "location": "Cairo" },
+    { "src": "/media/brand-collage.jpg", "label": "Branding table", "location": "New Cairo" },
+    { "src": "/media/city-lunch.png", "label": "Street tasting lane", "location": "Giza" },
+    { "src": "/media/dodge-download-1.png", "label": "Media bunker", "location": "Cairo Downtown" },
+    { "src": "/media/68e28581a63c2df9d7661bb5_31878b57-6a54-41cc-bafc-20398520dd6d.avif", "label": "Set build", "location": "New Cairo" },
+    { "src": "/media/68e2857f3bb9f25ca3ea81ab_4cee3d6c-44f7-41be-846b-8192a92bc7e6.avif", "label": "Stage setup", "location": "Cairo" },
+    { "src": "/media/68e2857f58b60449ec3681e8_9541b5e9-8fe0-4ee7-9580-894ba0860e2e.avif", "label": "Activation pods", "location": "Giza" }
+  ],
+  "studio": {
+    "headline": "Experiential marketing meets media discipline.",
+    "body": "Event producers, industrial designers, and media buyers share one P&L. That means the pop-up set design, the merch drop, and the paid spend model all ladder back to the same KPIs.",
+    "principles": [
+      {
+        "title": "Moments with math",
+        "description": "Every creative swing includes audience forecasts, channel mix, and revenue scenarios."
+      },
+      {
+        "title": "Crewed for speed",
+        "description": "We embed show callers, fabrication partners, and media traders so decisions land in minutes."
+      },
+      {
+        "title": "Sustain the hype",
+        "description": "Post-event content, remarketing, and sampling follow-ups keep momentum for months."
+      }
+    ],
+    "stats": [
+      { "label": "Launches/year", "value": "48" },
+      { "label": "Media managed", "value": "$68M" },
+      { "label": "Crew on tour", "value": "55" }
+    ]
+  }
+}
